@@ -1,5 +1,6 @@
 resource "aws_instance" "bastion" {
   ami           = local.ami_id
+  key_name      = "workstation"
   instance_type = "t3.micro"
   vpc_security_group_ids = [local.bastion_sg_id]
   subnet_id     = local.public_subnet_id
