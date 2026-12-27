@@ -10,7 +10,7 @@ resource "aws_eks_access_policy_association" "bastion" {
   principal_arn = local.bastion_iam_role_id
 
   access_scope {
-    type = "Cluster"
+    type = "cluster"
   }
 
     depends_on = [aws_eks_access_entry.bastion]
