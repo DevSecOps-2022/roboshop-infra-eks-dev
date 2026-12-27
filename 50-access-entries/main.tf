@@ -1,4 +1,4 @@
-resource "aws_access_entry" "bastion" {
+resource "aws_eks_access_entry" "bastion" {
     cluster_name = local.eks_cluster_name
     principal_arn = local.bastion_iam_role_id
     type    = "STANDARD"
