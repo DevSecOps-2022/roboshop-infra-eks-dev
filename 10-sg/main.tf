@@ -1,5 +1,5 @@
 module "sg" {
-    count = lenth(var.sg_names)
+    count = length(var.sg_names)
     source = "git::https://github.com/daws-90s/terraform-aws-sg.git?ref=main"
     project = var.project
     environment = var.environment
