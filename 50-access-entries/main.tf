@@ -13,4 +13,5 @@ resource "aws_eks_access_policy_association" "bastion" {
     type = "Cluster"
   }
 
+    depends_on = [aws_eks_access_entry.bastion]
 }
